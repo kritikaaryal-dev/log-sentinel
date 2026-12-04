@@ -1,0 +1,151 @@
+Nov 30 00:17:00 linux-victim CRON[15328]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 01:17:00 linux-victim CRON[16247]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 02:17:00 linux-victim CRON[34118]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 03:17:00 linux-victim CRON[40453]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 04:17:00 linux-victim CRON[2739]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 05:17:00 linux-victim CRON[37781]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 06:17:00 linux-victim CRON[14031]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 07:17:00 linux-victim CRON[47925]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 08:17:00 linux-victim CRON[43590]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 08:37:00 linux-victim sshd[2952]: Accepted password for carol from 10.0.50.31 port 7140 ssh2
+Nov 30 08:37:00 linux-victim sshd[2952]: pam_unix(sshd:session): session opened for user carol(uid=1001) by (uid=0)
+Nov 30 09:17:00 linux-victim CRON[46962]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 10:06:00 linux-victim sshd[59469]: Accepted password for bob from 10.0.50.25 port 36741 ssh2
+Nov 30 10:06:00 linux-victim sshd[59469]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Nov 30 10:06:40 linux-victim sshd[19024]: Failed password for alice from 10.0.50.21 port 17049 ssh2
+Nov 30 10:07:00 linux-victim sshd[15628]: Accepted password for alice from 10.0.50.21 port 10144 ssh2
+Nov 30 10:07:00 linux-victim sshd[15628]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Nov 30 10:17:00 linux-victim CRON[36713]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 11:05:00 linux-victim sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 30 11:17:00 linux-victim CRON[28493]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 12:17:00 linux-victim CRON[15446]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 13:17:00 linux-victim CRON[30439]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 14:02:00 linux-victim sshd[7619]: Failed password for root from 203.0.113.45 port 25911 ssh2
+Nov 30 14:02:02 linux-victim sshd[19217]: Failed password for root from 203.0.113.45 port 30714 ssh2
+Nov 30 14:02:04 linux-victim sshd[42660]: Failed password for root from 203.0.113.45 port 55664 ssh2
+Nov 30 14:02:06 linux-victim sshd[24909]: Failed password for root from 203.0.113.45 port 11659 ssh2
+Nov 30 14:02:08 linux-victim sshd[25260]: Failed password for root from 203.0.113.45 port 24283 ssh2
+Nov 30 14:02:10 linux-victim sshd[14730]: Failed password for root from 203.0.113.45 port 44920 ssh2
+Nov 30 14:02:12 linux-victim sshd[18496]: Failed password for root from 203.0.113.45 port 46994 ssh2
+Nov 30 14:02:14 linux-victim sshd[62384]: Failed password for root from 203.0.113.45 port 45796 ssh2
+Nov 30 14:02:16 linux-victim sshd[43469]: Failed password for root from 203.0.113.45 port 5679 ssh2
+Nov 30 14:02:18 linux-victim sshd[40920]: Failed password for root from 203.0.113.45 port 42613 ssh2
+Nov 30 14:02:20 linux-victim sshd[12215]: Failed password for root from 203.0.113.45 port 36005 ssh2
+Nov 30 14:02:22 linux-victim sshd[48784]: Failed password for root from 203.0.113.45 port 17043 ssh2
+Nov 30 14:02:24 linux-victim sshd[11708]: Failed password for root from 203.0.113.45 port 31294 ssh2
+Nov 30 14:02:26 linux-victim sshd[25867]: Failed password for root from 203.0.113.45 port 18691 ssh2
+Nov 30 14:02:28 linux-victim sshd[61646]: Failed password for root from 203.0.113.45 port 42943 ssh2
+Nov 30 14:02:30 linux-victim sshd[46099]: Failed password for root from 203.0.113.45 port 37500 ssh2
+Nov 30 14:02:32 linux-victim sshd[15392]: Failed password for root from 203.0.113.45 port 45866 ssh2
+Nov 30 14:02:34 linux-victim sshd[22252]: Failed password for root from 203.0.113.45 port 56237 ssh2
+Nov 30 14:02:36 linux-victim sshd[51352]: Failed password for root from 203.0.113.45 port 51855 ssh2
+Nov 30 14:02:38 linux-victim sshd[4665]: Failed password for root from 203.0.113.45 port 16010 ssh2
+Nov 30 14:02:40 linux-victim sshd[54857]: Failed password for root from 203.0.113.45 port 3103 ssh2
+Nov 30 14:02:42 linux-victim sshd[53759]: Failed password for root from 203.0.113.45 port 21673 ssh2
+Nov 30 14:02:44 linux-victim sshd[27290]: Failed password for root from 203.0.113.45 port 18546 ssh2
+Nov 30 14:02:46 linux-victim sshd[5337]: Failed password for root from 203.0.113.45 port 14826 ssh2
+Nov 30 14:02:48 linux-victim sshd[60843]: Failed password for root from 203.0.113.45 port 62794 ssh2
+Nov 30 14:02:50 linux-victim sshd[38170]: Failed password for root from 203.0.113.45 port 58433 ssh2
+Nov 30 14:02:52 linux-victim sshd[48049]: Failed password for root from 203.0.113.45 port 21622 ssh2
+Nov 30 14:02:54 linux-victim sshd[14934]: Failed password for root from 203.0.113.45 port 43954 ssh2
+Nov 30 14:02:56 linux-victim sshd[33717]: Failed password for root from 203.0.113.45 port 26928 ssh2
+Nov 30 14:02:58 linux-victim sshd[58978]: Failed password for root from 203.0.113.45 port 60935 ssh2
+Nov 30 14:03:00 linux-victim sshd[43129]: Failed password for root from 203.0.113.45 port 31071 ssh2
+Nov 30 14:03:02 linux-victim sshd[10363]: Failed password for root from 203.0.113.45 port 18359 ssh2
+Nov 30 14:03:04 linux-victim sshd[10150]: Failed password for root from 203.0.113.45 port 17162 ssh2
+Nov 30 14:03:06 linux-victim sshd[49823]: Failed password for root from 203.0.113.45 port 37789 ssh2
+Nov 30 14:03:08 linux-victim sshd[36322]: Failed password for root from 203.0.113.45 port 18219 ssh2
+Nov 30 14:03:10 linux-victim sshd[49956]: Failed password for root from 203.0.113.45 port 39311 ssh2
+Nov 30 14:03:12 linux-victim sshd[29077]: Failed password for root from 203.0.113.45 port 59839 ssh2
+Nov 30 14:03:14 linux-victim sshd[39242]: Failed password for root from 203.0.113.45 port 27175 ssh2
+Nov 30 14:03:16 linux-victim sshd[24723]: Failed password for root from 203.0.113.45 port 15373 ssh2
+Nov 30 14:03:18 linux-victim sshd[10065]: Failed password for root from 203.0.113.45 port 34392 ssh2
+Nov 30 14:17:00 linux-victim CRON[39618]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 15:17:00 linux-victim CRON[19231]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 16:17:00 linux-victim CRON[54046]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 16:30:00 linux-victim sshd[33343]: Invalid user admin from 198.51.100.23 port 6957
+Nov 30 16:30:00 linux-victim sshd[33343]: Failed password for invalid user admin from 198.51.100.23 port 50530 ssh2
+Nov 30 16:30:20 linux-victim sshd[4087]: Invalid user test from 198.51.100.23 port 57433
+Nov 30 16:30:20 linux-victim sshd[4087]: Failed password for invalid user test from 198.51.100.23 port 8185 ssh2
+Nov 30 16:30:40 linux-victim sshd[11016]: Invalid user oracle from 198.51.100.23 port 42120
+Nov 30 16:30:40 linux-victim sshd[11016]: Failed password for invalid user oracle from 198.51.100.23 port 11484 ssh2
+Nov 30 16:31:00 linux-victim sshd[52909]: Invalid user postgres from 198.51.100.23 port 45596
+Nov 30 16:31:00 linux-victim sshd[52909]: Failed password for invalid user postgres from 198.51.100.23 port 28666 ssh2
+Nov 30 16:31:20 linux-victim sshd[40086]: Invalid user ubuntu from 198.51.100.23 port 5163
+Nov 30 16:31:20 linux-victim sshd[40086]: Failed password for invalid user ubuntu from 198.51.100.23 port 26216 ssh2
+Nov 30 16:31:40 linux-victim sshd[26009]: Invalid user guest from 198.51.100.23 port 40052
+Nov 30 16:31:40 linux-victim sshd[26009]: Failed password for invalid user guest from 198.51.100.23 port 31674 ssh2
+Nov 30 16:32:00 linux-victim sshd[35676]: Invalid user ftpuser from 198.51.100.23 port 17476
+Nov 30 16:32:00 linux-victim sshd[35676]: Failed password for invalid user ftpuser from 198.51.100.23 port 64640 ssh2
+Nov 30 16:32:20 linux-victim sshd[37256]: Invalid user jenkins from 198.51.100.23 port 57412
+Nov 30 16:32:20 linux-victim sshd[37256]: Failed password for invalid user jenkins from 198.51.100.23 port 62763 ssh2
+Nov 30 16:32:40 linux-victim sshd[1752]: Invalid user git from 198.51.100.23 port 45583
+Nov 30 16:32:40 linux-victim sshd[1752]: Failed password for invalid user git from 198.51.100.23 port 48233 ssh2
+Nov 30 16:33:00 linux-victim sshd[8507]: Invalid user support from 198.51.100.23 port 45676
+Nov 30 16:33:00 linux-victim sshd[8507]: Failed password for invalid user support from 198.51.100.23 port 58985 ssh2
+Nov 30 16:33:20 linux-victim sshd[36190]: Invalid user pi from 198.51.100.23 port 50209
+Nov 30 16:33:20 linux-victim sshd[36190]: Failed password for invalid user pi from 198.51.100.23 port 18486 ssh2
+Nov 30 16:33:40 linux-victim sshd[51370]: Invalid user user from 198.51.100.23 port 43006
+Nov 30 16:33:40 linux-victim sshd[51370]: Failed password for invalid user user from 198.51.100.23 port 23293 ssh2
+Nov 30 17:17:00 linux-victim CRON[57970]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 18:17:00 linux-victim CRON[1425]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 19:17:00 linux-victim CRON[50729]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 20:17:00 linux-victim CRON[53810]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 21:17:00 linux-victim CRON[11463]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 22:17:00 linux-victim CRON[46753]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 30 23:17:00 linux-victim CRON[28696]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 00:17:00 linux-victim CRON[61443]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 01:17:00 linux-victim CRON[25807]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 02:13:00 linux-victim sshd[8310]: Accepted publickey for bob from 10.0.50.25 port 20234 ssh2: ED25519 SHA256:k3yF1ng3rpr1nt
+Dec  1 02:17:00 linux-victim CRON[6164]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 03:17:00 linux-victim CRON[37178]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 04:17:00 linux-victim CRON[20213]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 05:17:00 linux-victim CRON[55355]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 06:17:00 linux-victim CRON[42198]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 07:17:00 linux-victim CRON[41535]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 08:17:00 linux-victim CRON[59028]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 08:23:40 linux-victim sshd[56541]: Failed password for bob from 10.0.50.25 port 23541 ssh2
+Dec  1 08:24:00 linux-victim sshd[40565]: Accepted password for bob from 10.0.50.25 port 18335 ssh2
+Dec  1 08:24:00 linux-victim sshd[40565]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Dec  1 08:46:00 linux-victim sshd[9180]: Accepted password for carol from 10.0.50.31 port 64774 ssh2
+Dec  1 08:46:00 linux-victim sshd[9180]: pam_unix(sshd:session): session opened for user carol(uid=1001) by (uid=0)
+Dec  1 09:16:40 linux-victim sshd[63731]: Failed password for alice from 10.0.50.21 port 51036 ssh2
+Dec  1 09:17:00 linux-victim sshd[23059]: Accepted password for alice from 10.0.50.21 port 7698 ssh2
+Dec  1 09:17:00 linux-victim sshd[23059]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Dec  1 09:17:00 linux-victim CRON[57472]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 10:17:00 linux-victim CRON[24700]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 11:05:00 linux-victim sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 11:17:00 linux-victim CRON[38837]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 12:17:00 linux-victim CRON[13601]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 13:17:00 linux-victim CRON[47174]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 13:40:00 linux-victim sshd[29492]: Failed password for deploy from 203.0.113.77 port 11365 ssh2
+Dec  1 13:40:03 linux-victim sshd[30735]: Failed password for deploy from 203.0.113.77 port 1212 ssh2
+Dec  1 13:40:06 linux-victim sshd[63509]: Failed password for deploy from 203.0.113.77 port 48323 ssh2
+Dec  1 13:40:09 linux-victim sshd[58399]: Failed password for deploy from 203.0.113.77 port 48164 ssh2
+Dec  1 13:40:12 linux-victim sshd[18261]: Failed password for deploy from 203.0.113.77 port 64693 ssh2
+Dec  1 13:40:15 linux-victim sshd[33806]: Failed password for deploy from 203.0.113.77 port 50935 ssh2
+Dec  1 13:40:18 linux-victim sshd[12708]: Failed password for deploy from 203.0.113.77 port 34271 ssh2
+Dec  1 13:40:21 linux-victim sshd[60809]: Failed password for deploy from 203.0.113.77 port 7973 ssh2
+Dec  1 13:40:24 linux-victim sshd[58050]: Failed password for deploy from 203.0.113.77 port 41979 ssh2
+Dec  1 13:40:27 linux-victim sshd[20558]: Failed password for deploy from 203.0.113.77 port 56159 ssh2
+Dec  1 13:40:30 linux-victim sshd[42874]: Failed password for deploy from 203.0.113.77 port 34270 ssh2
+Dec  1 13:40:33 linux-victim sshd[40909]: Failed password for deploy from 203.0.113.77 port 14035 ssh2
+Dec  1 13:40:36 linux-victim sshd[11016]: Failed password for deploy from 203.0.113.77 port 25504 ssh2
+Dec  1 13:40:39 linux-victim sshd[50971]: Failed password for deploy from 203.0.113.77 port 11587 ssh2
+Dec  1 13:40:42 linux-victim sshd[36348]: Failed password for deploy from 203.0.113.77 port 63488 ssh2
+Dec  1 13:40:50 linux-victim sshd[52028]: Accepted password for deploy from 203.0.113.77 port 61452 ssh2
+Dec  1 13:41:50 linux-victim sudo:   deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash
+Dec  1 13:42:50 linux-victim useradd[35757]: new group: name=backdoor, GID=1005
+Dec  1 13:42:50 linux-victim useradd[61194]: new user: name=backdoor, UID=1005, GID=1005, home=/home/backdoor, shell=/bin/bash, from=/dev/pts/1
+Dec  1 13:43:50 linux-victim usermod[1037]: add 'backdoor' to group 'sudo'
+Dec  1 13:43:50 linux-victim usermod[40252]: add 'backdoor' to shadow group 'sudo'
+Dec  1 14:17:00 linux-victim CRON[5558]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 15:17:00 linux-victim CRON[4003]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 16:17:00 linux-victim CRON[44336]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 17:17:00 linux-victim CRON[15935]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 18:17:00 linux-victim CRON[51663]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 19:17:00 linux-victim CRON[19965]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 20:17:00 linux-victim CRON[6229]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 21:17:00 linux-victim CRON[57054]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 22:17:00 linux-victim CRON[16256]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 23:17:00 linux-victim CRON[57785]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)

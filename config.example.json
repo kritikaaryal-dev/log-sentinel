@@ -1,0 +1,10 @@
+{
+  "brute_force": { "threshold": 5, "window_seconds": 60 },
+  "password_spray": { "distinct_users": 5, "window_seconds": 600 },
+  "brute_force_success": { "min_failures": 5, "lookback_seconds": 3600 },
+  "off_hours": { "enabled": true, "start_hour": 7, "end_hour": 19, "weekends": true },
+  "web_dir_scan": { "threshold": 20, "window_seconds": 60 },
+  "privileged_groups": ["sudo", "wheel", "admin", "root", "administrators",
+                        "domain admins", "enterprise admins", "remote desktop users"],
+  "allowlist_ips": ["10.0.50.10"]
+}

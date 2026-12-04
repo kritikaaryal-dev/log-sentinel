@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+report.html
+alerts.json
+*.egg-info/
